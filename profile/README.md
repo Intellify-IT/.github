@@ -12,7 +12,7 @@ Based in Nairobi, Kenya, since 2024. We serve clients across Kenya, Africa and w
 - **Cloud, hosting & domains:** domains, hosting, email and SSL set up, secured and renewed for you.
 
 ## Our own products
-AGIE (AI governance) and Budget Book (personal finance) are in development; AI Lab is a concept. See [intellify-it.com/products](https://intellify-it.com/products/).
+**Safisec** (AI governance: risk register to a Kenya DPA / ISO/IEC 27001 remediation plan) has a live demo; **Kichapaa** (personal money coach) is running with a small group of named testers; **AI Lab** is where new products start. See [intellify-it.com/products](https://intellify-it.com/products/).
 
 ## Contact
 - Web: [intellify-it.com](https://intellify-it.com/) · [Work](https://intellify-it.com/work/) · [Pricing](https://intellify-it.com/pricing/)
