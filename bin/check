@@ -2,6 +2,7 @@
 # bin/check — Intellify-IT/.github gate: org profile truth + links, no secrets. (Issue #1, 12 Nov 2026)
 set -u
 cd "$(dirname "$0")/.."
+git config core.hooksPath >/dev/null 2>&1 || git config core.hooksPath .githooks  # INTELLIFY-S01: pre-commit gitleaks hook on
 fail=0; f=profile/README.md
 [ -f "$f" ] || { echo "FAIL: $f missing"; exit 1; }
 for need in "https://intellify-it.com" "https://www.linkedin.com/company/intellify-it" "https://www.facebook.com/intellifyit" "https://x.com/intellifyit" "hello@intellify-it.com" "security@intellify-it.com"; do
